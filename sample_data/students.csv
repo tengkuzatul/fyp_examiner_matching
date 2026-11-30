@@ -1,0 +1,91 @@
+Student ID,Name,Student Group,FYP Level,Project Title,SV,Examiner
+2024100000,Student 001,CS2405A,FYP1,Secure File Sharing System with Encryption for Public Universities,Dr Kumar,
+2024100001,Student 002,CS2406A,FYP2,E-Commerce Website with Admin Panel in Rural Areas,Dr Devi,Dr Hafiz
+2024100002,Student 003,CS2405B,FYP1,Sales Forecasting Analytics Dashboard in Selangor,Dr Eva,
+2024100003,Student 004,CS2406B,FYP2,Mobile App for Mosque Event Notification for Local Communities,Dr Wong,Dr Aminah
+2024100004,Student 005,CS2405A,FYP1,IoT Smart Home Monitoring with Arduino for Local Communities,Dr Faizal,
+2024100005,Student 006,CS2406A,FYP2,Face Recognition Attendance System in Selangor,Dr Lim,Dr Devi
+2024100006,Student 007,CS2405B,FYP1,Malay Text Summarisation Tool for Local Communities,Dr Kumar,
+2024100007,Student 008,CS2406B,FYP2,Augmented Reality Learning App for Children for Small Businesses,Dr Wong,Dr Aminah
+2024100008,Student 009,CS2405A,FYP1,DevOps Pipeline for Web Deployment for Public Universities,Dr Siti,
+2024100009,Student 010,CS2406A,FYP2,Genetic Algorithm for Nurse Rostering for UiTM Students,Dr Wong,Dr Siti
+2024100010,Student 011,CS2405B,FYP1,Mental Health Self-Assessment App for Small Businesses,Dr Nurul,
+2024100011,Student 012,CS2406B,FYP2,Spatial Analysis of Flood-Prone Areas for Malaysian SMEs,Dr Rahman,Dr Wong
+2024100012,Student 013,CS2405A,FYP1,Secure File Sharing System with Encryption for Local Communities,Dr Wong,
+2024100013,Student 014,CS2406A,FYP2,E-Commerce Website with Admin Panel for Local Communities,Dr Devi,Dr Chen
+2024100014,Student 015,CS2405B,FYP1,Customer Churn Prediction Using Data Mining for Local Communities,Dr Eva,
+2024100015,Student 016,CS2406B,FYP2,Cross-Platform Flutter App for Food Ordering for Malaysian SMEs,Dr Aminah,Dr Lim
+2024100016,Student 017,CS2405A,FYP1,IoT Smart Home Monitoring with Arduino for Government Agencies,Dr Faizal,
+2024100017,Student 018,CS2406A,FYP2,Face Recognition Attendance System for Local Communities,Dr Chen,Dr Lim
+2024100018,Student 019,CS2405B,FYP1,Automatic Essay Scoring with NLP for UiTM Students,Dr Kumar,
+2024100019,Student 020,CS2406B,FYP2,Educational Game for Learning Jawi for Government Agencies,Dr Siti,Dr Faizal
+2024100020,Student 021,CS2405A,FYP1,Distributed Cloud Storage Monitoring Tool in Rural Areas,Dr Hafiz,
+2024100021,Student 022,CS2406A,FYP2,Exam Timetable Scheduling Using Harmony Search for Public Universities,Dr Wong,Dr Faizal
+2024100022,Student 023,CS2405B,FYP1,Diabetes Risk Decision Support System for Small Businesses,Dr Nurul,
+2024100023,Student 024,CS2406B,FYP2,Web GIS for Halal Restaurant Finder in Rural Areas,Dr Rahman,Dr Chen
+2024100024,Student 025,CS2405A,FYP1,Password Strength and Breach Checker for Small Businesses,Dr Chen,
+2024100025,Student 026,CS2406A,FYP2,E-Commerce Website with Admin Panel for Local Communities,Dr Devi,Dr Eva
+2024100026,Student 027,CS2405B,FYP1,Sales Forecasting Analytics Dashboard for UiTM Students,Dr Faizal,
+2024100027,Student 028,CS2406B,FYP2,Cross-Platform Flutter App for Food Ordering for Small Businesses,Dr Aminah,Dr Kumar
+2024100028,Student 029,CS2405A,FYP1,Embedded Air Quality Monitoring Device for Local Communities,Dr Faizal,
+2024100029,Student 030,CS2406A,FYP2,Object Detection for Retail Shelf Monitoring for Small Businesses,Dr Lim,Dr Kumar
+2024100030,Student 031,CS2405B,FYP1,Automatic Essay Scoring with NLP for Small Businesses,Dr Kumar,
+2024100031,Student 032,CS2406B,FYP2,Augmented Reality Learning App for Children for Malaysian SMEs,Dr Siti,Dr Rahman
+2024100032,Student 033,CS2405A,FYP1,Serverless Microservices for Online Voting for Local Communities,Dr Hafiz,
+2024100033,Student 034,CS2406A,FYP2,Course Timetabling with Metaheuristics for Malaysian SMEs,Dr Wong,Dr Eva
+2024100034,Student 035,CS2405B,FYP1,Hospital Bed Management Information System for Local Communities,Dr Nurul,
+2024100035,Student 036,CS2406B,FYP2,Bus Tracking System with Real-Time Map for Small Businesses,Dr Devi,Dr Rahman
+2024100036,Student 037,CS2405A,FYP1,Malware Classification Tool for Government Agencies,Dr Rahman,
+2024100037,Student 038,CS2406A,FYP2,Student Club Management System in Selangor,Dr Devi,Dr Eva
+2024100038,Student 039,CS2405B,FYP1,Machine Learning Model to Predict Student Dropout in Rural Areas,Dr Eva,
+2024100039,Student 040,CS2406B,FYP2,Mobile App for Mosque Event Notification for Malaysian SMEs,Dr Eva,Dr Aminah
+2024100040,Student 041,CS2405A,FYP1,Embedded Air Quality Monitoring Device for Public Universities,Dr Faizal,
+2024100041,Student 042,CS2406A,FYP2,Deep Learning Detection of Plant Leaf Disease from Images for Local Communities,Dr Lim,Dr Eva
+2024100042,Student 043,CS2405B,FYP1,Chatbot for University Student Enquiries for UiTM Students,Dr Kumar,
+2024100043,Student 044,CS2406B,FYP2,Educational Game for Learning Jawi for Government Agencies,Dr Siti,Dr Nurul
+2024100044,Student 045,CS2405A,FYP1,DevOps Pipeline for Web Deployment for Small Businesses,Dr Hafiz,
+2024100045,Student 046,CS2406A,FYP2,Genetic Algorithm for Nurse Rostering in Rural Areas,Dr Wong,Dr Hafiz
+2024100046,Student 047,CS2405B,FYP1,Hospital Bed Management Information System in Selangor,Dr Nurul,
+2024100047,Student 048,CS2406B,FYP2,Bus Tracking System with Real-Time Map for Malaysian SMEs,Dr Devi,Dr Rahman
+2024100048,Student 049,CS2405A,FYP1,Password Strength and Breach Checker for Public Universities,Dr Chen,
+2024100049,Student 050,CS2406A,FYP2,Student Club Management System for Local Communities,Dr Devi,Dr Chen
+2024100050,Student 051,CS2405B,FYP1,Credit Risk Classification with Random Forest for Malaysian SMEs,Dr Eva,
+2024100051,Student 052,CS2406B,FYP2,Mobile Expense Tracker App in Rural Areas,Dr Aminah,Dr Eva
+2024100052,Student 053,CS2405A,FYP1,Sensor-Based Flood Early Warning System for Small Businesses,Dr Wong,
+2024100053,Student 054,CS2406A,FYP2,Fruit Ripeness Classification with CNN for UiTM Students,Dr Aminah,Dr Lim
+2024100054,Student 055,CS2405B,FYP1,Sentiment Analysis of Malaysian Product Reviews for Small Businesses,Dr Wong,
+2024100055,Student 056,CS2406B,FYP2,Online Quiz System with Gamification for UiTM Students,Dr Siti,Dr Faizal
+2024100056,Student 057,CS2405A,FYP1,Distributed Cloud Storage Monitoring Tool in Rural Areas,Dr Hafiz,
+2024100057,Student 058,CS2406A,FYP2,Course Timetabling with Metaheuristics for Public Universities,Dr Rahman,Dr Kumar
+2024100058,Student 059,CS2405B,FYP1,Telemedicine Platform for Rural Patients for Malaysian SMEs,Dr Nurul,
+2024100059,Student 060,CS2406B,FYP2,Web GIS for Halal Restaurant Finder for UiTM Students,Dr Rahman,Dr Chen
+2024100060,Student 061,CS2405A,FYP1,Intelligent Web-Based Forensic System for Detecting Phishing Threats for Malaysian SMEs,Dr Chen,
+2024100061,Student 062,CS2406A,FYP2,Online Booking System with Database Management in Selangor,Dr Devi,Dr Rahman
+2024100062,Student 063,CS2405B,FYP1,Credit Risk Classification with Random Forest for Government Agencies,Dr Eva,
+2024100063,Student 064,CS2406B,FYP2,Cross-Platform Flutter App for Food Ordering for Malaysian SMEs,Dr Aminah,Dr Kumar
+2024100064,Student 065,CS2405A,FYP1,Embedded Air Quality Monitoring Device for UiTM Students,Dr Faizal,
+2024100065,Student 066,CS2406A,FYP2,Fruit Ripeness Classification with CNN for Government Agencies,Dr Kumar,Dr Lim
+2024100066,Student 067,CS2405B,FYP1,Automatic Essay Scoring with NLP for Public Universities,Dr Kumar,
+2024100067,Student 068,CS2406B,FYP2,Educational Game for Learning Jawi for Local Communities,Dr Faizal,Dr Siti
+2024100068,Student 069,CS2405A,FYP1,Serverless Microservices for Online Voting for Public Universities,Dr Hafiz,
+2024100069,Student 070,CS2406A,FYP2,Course Timetabling with Metaheuristics for UiTM Students,Dr Wong,Dr Devi
+2024100070,Student 071,CS2405B,FYP1,Telemedicine Platform for Rural Patients for Small Businesses,Dr Nurul,
+2024100071,Student 072,CS2406B,FYP2,Bus Tracking System with Real-Time Map in Rural Areas,Dr Rahman,Dr Wong
+2024100072,Student 073,CS2405A,FYP1,Secure File Sharing System with Encryption in Selangor,Dr Chen,
+2024100073,Student 074,CS2406A,FYP2,E-Commerce Website with Admin Panel for Government Agencies,Dr Devi,Dr Chen
+2024100074,Student 075,CS2405B,FYP1,Credit Risk Classification with Random Forest for Small Businesses,Dr Eva,
+2024100075,Student 076,CS2406B,FYP2,Cross-Platform Flutter App for Food Ordering for UiTM Students,Dr Aminah,Dr Lim
+2024100076,Student 077,CS2405A,FYP1,IoT Smart Home Monitoring with Arduino in Selangor,Dr Nurul,
+2024100077,Student 078,CS2406A,FYP2,Vehicle Plate Recognition Using Image Processing for Malaysian SMEs,Dr Lim,Dr Devi
+2024100078,Student 079,CS2405B,FYP1,Malay Text Summarisation Tool for Local Communities,Dr Kumar,
+2024100079,Student 080,CS2406B,FYP2,Augmented Reality Learning App for Children for Public Universities,Dr Siti,Dr Faizal
+2024100080,Student 081,CS2405A,FYP1,Blockchain-Based Certificate Verification System for Government Agencies,Dr Hafiz,
+2024100081,Student 082,CS2406A,FYP2,Vehicle Routing Optimisation for Delivery for Public Universities,Dr Wong,Dr Faizal
+2024100082,Student 083,CS2405B,FYP1,Clinic Appointment and Patient Record System for UiTM Students,Dr Nurul,
+2024100083,Student 084,CS2406B,FYP2,Web GIS for Halal Restaurant Finder for Local Communities,Dr Hafiz,Dr Rahman
+2024100084,Student 085,CS2405A,FYP1,Secure File Sharing System with Encryption for Government Agencies,Dr Chen,
+2024100085,Student 086,CS2406A,FYP2,E-Commerce Website with Admin Panel for Government Agencies,Dr Nurul,Dr Faizal
+2024100086,Student 087,CS2405B,FYP1,Crop Yield Prediction with Regression for Government Agencies,Dr Eva,
+2024100087,Student 088,CS2406B,FYP2,Mobile App for Mosque Event Notification for Government Agencies,Dr Aminah,Dr Lim
+2024100088,Student 089,CS2405A,FYP1,IoT Smart Home Monitoring with Arduino for Malaysian SMEs,Dr Faizal,
+2024100089,Student 090,CS2406A,FYP2,Face Recognition Attendance System in Selangor,Dr Lim,Dr Chen
